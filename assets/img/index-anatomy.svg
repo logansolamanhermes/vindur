@@ -1,22 +1,20 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1600" height="520" viewBox="0 0 1600 520" role="img">
 <rect width="1600" height="520" fill="#F3F4F6"/>
-<text x="64" y="52" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="15" letter-spacing="2.5" fill="#06B6D4">FIG 03.1 — BROADCAST INDEX BAR · ANATOMY</text>
-<line x1="300" y1="130" x2="300" y2="202" stroke="#06B6D4" stroke-width="3"/>
-<line x1="1180" y1="130" x2="1180" y2="202" stroke="#06B6D4" stroke-width="3"/>
-<line x1="300" y1="166" x2="1180" y2="166" stroke="#4B5563" stroke-width="1"/>
-<text x="740" y="190" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="40" letter-spacing="7" fill="#4B5563" text-anchor="middle">HEADWIND</text>
-<text x="300" y="120" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" letter-spacing="1.5" fill="#06B6D4" text-anchor="middle" font-weight="400">2 PT</text>
-<text x="1180" y="120" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" letter-spacing="1.5" fill="#06B6D4" text-anchor="middle" font-weight="400">2 PT</text>
-<text x="740" y="110" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" letter-spacing="1.5" fill="#5A6B7A" text-anchor="middle" font-weight="400">CAP-HEIGHT + 20%</text>
-<line x1="312" y1="230" x2="480" y2="230" stroke="#06B6D4" stroke-width="1.5"/>
-<text x="396" y="258" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" letter-spacing="1.5" fill="#06B6D4" text-anchor="middle" font-weight="400">0.5X MIN PADDING</text>
-<rect x="64" y="310" width="1472" height="64" fill="none" stroke="#4B5563" stroke-width="1"/>
-<line x1="96" y1="326" x2="96" y2="358" stroke="#06B6D4" stroke-width="3"/><line x1="1504" y1="326" x2="1504" y2="358" stroke="#06B6D4" stroke-width="3"/>
-<text x="800" y="355" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="28" letter-spacing="5" fill="#4B5563" text-anchor="middle">| RIDGE 2,400 M · 40 KM/H HEADWIND |</text>
-<text x="64" y="400" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" letter-spacing="1.5" fill="#4B5563" text-anchor="start" font-weight="400">CORRECT — ONE MEASUREMENT PER CLAIM</text>
-<rect x="64" y="424" width="1472" height="64" fill="none" stroke="#9AA5B1" stroke-width="1"/>
-<line x1="96" y1="440" x2="96" y2="472" stroke="#06B6D4" stroke-width="3"/><line x1="800" y1="440" x2="800" y2="472" stroke="#06B6D4" stroke-width="3"/><line x1="1504" y1="440" x2="1504" y2="472" stroke="#06B6D4" stroke-width="3"/>
-<text x="800" y="469" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="28" letter-spacing="5" fill="#5A6B7A" text-anchor="middle">| RIDGE 2,400 M · 40 KM/H HEADWIND |</text>
-<line x1="120" y1="456" x2="1480" y2="456" stroke="#06B6D4" stroke-width="3"/>
-<text x="64" y="512" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" letter-spacing="1.5" fill="#06B6D4" text-anchor="start" font-weight="400">WRONG — INTRUSIVE TICK-MARK INSIDE THE BAR</text>
+<rect x="0" y="0" width="1600" height="4" fill="#06B6D4"/><rect x="0" y="518" width="1600" height="2" fill="#9CA3AF" opacity="0.5"/><polygon points="0,0 1600,0 1340,4 0,4" fill="#4B5563" opacity="0.85"/>
+
+<text x="64" y="52" font-family="'IBM Plex Mono', monospace" font-size="15" letter-spacing="2.5" fill="#06B6D4">FIG 03.1 — BROADCAST INDEX BAR — ANATOMY</text>
+<rect x="120" y="250" width="1360" height="64" fill="none" stroke="#4B5563" stroke-width="2"/>
+<line x1="120" y1="282" x2="1480" y2="282" stroke="#06B6D4" stroke-width="3"/>
+<text x="150" y="292" font-family="'IBM Plex Mono', monospace" font-size="20" letter-spacing="3" fill="#4B5563" text-anchor="start" font-weight="700">FIELD RECORD</text>
+<text x="1450" y="292" font-family="'IBM Plex Mono', monospace" font-size="18" letter-spacing="1.5" fill="#9CA3AF" text-anchor="end" font-weight="400">12.0°C · RAIN</text>
+<line x1="220" y1="314" x2="220" y2="370" stroke="#06B6D4" stroke-width="1.5"/><circle cx="220" cy="314" r="4" fill="#06B6D4"/>
+<text x="220" y="400" font-family="'Archivo', sans-serif" font-size="20" letter-spacing="1.5" fill="#4B5563" text-anchor="middle" font-weight="700">A — LABEL</text>
+<text x="220" y="428" font-family="'IBM Plex Mono', monospace" font-size="12" letter-spacing="1.5" fill="#9CA3AF" text-anchor="middle" font-weight="400">SECTION NAME, MONO CAPS</text>
+<line x1="800" y1="314" x2="800" y2="370" stroke="#06B6D4" stroke-width="1.5"/><circle cx="800" cy="314" r="4" fill="#06B6D4"/>
+<text x="800" y="400" font-family="'Archivo', sans-serif" font-size="20" letter-spacing="1.5" fill="#4B5563" text-anchor="middle" font-weight="700">B — FILL</text>
+<text x="800" y="428" font-family="'IBM Plex Mono', monospace" font-size="12" letter-spacing="1.5" fill="#9CA3AF" text-anchor="middle" font-weight="400">THE BAR IS THE RULE</text>
+<line x1="1330" y1="314" x2="1330" y2="370" stroke="#06B6D4" stroke-width="1.5"/><circle cx="1330" cy="314" r="4" fill="#06B6D4"/>
+<text x="1330" y="400" font-family="'Archivo', sans-serif" font-size="20" letter-spacing="1.5" fill="#4B5563" text-anchor="middle" font-weight="700">C — DATA</text>
+<text x="1330" y="428" font-family="'IBM Plex Mono', monospace" font-size="12" letter-spacing="1.5" fill="#9CA3AF" text-anchor="middle" font-weight="400">LOGGED, NEVER POETIC</text>
+<text x="64" y="492" font-family="'IBM Plex Mono', monospace" font-size="13" letter-spacing="1.5" fill="#9CA3AF" text-anchor="start" font-weight="400">ONE BAR PER SPREAD · BAR WEIGHT = 2 PT · DATA ALWAYS RIGHT-ALIGNED</text>
 </svg>

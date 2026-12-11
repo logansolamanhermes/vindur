@@ -1,11 +1,13 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1600" height="420" viewBox="0 0 1600 420" role="img">
 <rect width="1600" height="420" fill="#F3F4F6"/>
-<text x="64" y="52" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="15" letter-spacing="2.5" fill="#06B6D4">FIG 02.2 — MANTRA LOCKUP</text>
-<line x1="264" y1="184" x2="336" y2="178" stroke="#4B5563" stroke-width="4"/><line x1="264" y1="205" x2="336" y2="199" stroke="#06B6D4" stroke-width="6"/><line x1="264" y1="226" x2="336" y2="220" stroke="#4B5563" stroke-width="4"/>
-<text textLength="330" lengthAdjust="spacingAndGlyphs" x="376" y="242" font-family="Archivo, 'Helvetica Neue', Arial, sans-serif" font-size="114" letter-spacing="-3" fill="#4B5563" text-anchor="start" font-weight="700">VINDUR</text>
-<text x="720" y="180" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="34" fill="#4B5563">®</text>
-<rect x="770" y="160" width="3" height="82" fill="#06B6D4"/>
-<text x="771" y="300" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" letter-spacing="1.5" fill="#06B6D4" text-anchor="middle" font-weight="400">2 PT</text>
-<text x="812" y="228" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="44" letter-spacing="6.2" fill="#4B5563">HEADWIND.</text>
-<text x="64" y="380" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" letter-spacing="1.5" fill="#5A6B7A" text-anchor="start" font-weight="400">DIVIDER FULL CAP-HEIGHT · 0.5X OFFSET · TERMINAL FULL STOP MANDATORY</text>
+<rect x="0" y="0" width="1600" height="4" fill="#06B6D4"/><rect x="0" y="418" width="1600" height="2" fill="#9CA3AF" opacity="0.5"/><polygon points="0,0 1600,0 1340,4 0,4" fill="#4B5563" opacity="0.85"/>
+
+<text x="64" y="52" font-family="'IBM Plex Mono', monospace" font-size="15" letter-spacing="2.5" fill="#06B6D4">FIG 02.2 — MANTRA LOCKUP — WORDMARK + MANTRA</text>
+<polygon points="152.4,174 267.6,161.4 267.6,168.6 152.4,181.2" fill="#4B5563"/><polygon points="152.4,210 267.6,197.4 267.6,204.6 152.4,217.2" fill="#06B6D4"/><polygon points="152.4,246 267.6,233.4 267.6,240.6 152.4,253.2" fill="#4B5563"/>
+<line x1="330" y1="120" x2="330" y2="300" stroke="#06B6D4" stroke-width="2"/>
+<text x="380" y="225" font-family="'Archivo', sans-serif" font-size="84" letter-spacing="2" fill="#4B5563" text-anchor="start" font-weight="800">VINDUR</text>
+<text x="380" y="285" font-family="'IBM Plex Mono', monospace" font-size="26" letter-spacing="4" fill="#9CA3AF" text-anchor="start" font-weight="400">|  HEADWIND.</text>
+<line x1="380" y1="330" x2="1180" y2="330" stroke="#06B6D4" stroke-width="1.5"/>
+<text x="380" y="360" font-family="'IBM Plex Mono', monospace" font-size="13" letter-spacing="1.5" fill="#9CA3AF" text-anchor="start" font-weight="400">MANTRA GAP = 1.0X · MANTRA SET IN MONO, TRACKED +0.25 EM</text>
+<text x="1540" y="360" font-family="'IBM Plex Mono', monospace" font-size="13" letter-spacing="1.5" fill="#06B6D4" text-anchor="end" font-weight="400">DO NOT STACK MANTRA UNDER WORDMARK</text>
 </svg>

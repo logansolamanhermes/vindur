@@ -54,7 +54,7 @@ PAGES = [
 CFG = {
     "title": "VINDUR® Brand Identity Guidelines",
     "mantra": "HEADWIND.",
-    "version": "SYSTEM v1.0",
+    "version": "SYSTEM v1.4",
     "copyright": "2026 VINDUR®. All geometry reserved.",
     "editBase": "https://github.com/logansolamanhermes/vindur/edit/main/content/",
     "feedback": "https://github.com/logansolamanhermes/vindur/issues/new?labels=feedback",
@@ -294,13 +294,16 @@ def render_page(slug, num, title, group, cfg, search_json):
         p_at = article.find("<p>", h1_end)
         if p_at != -1:
             article = article[:p_at] + '<p class="lede">' + article[p_at + 3:]
-    h1_text = _strip_tags(re.search(r"<h1[^>]*>(.*?)</h1>", article, flags=re.S).group(1))
+    # NOTE (11 Dec 2026): H1/TOC text comes out of md_to_html already entity-escaped
+    # (e.g. "&" -> "&amp;"), so unescape BEFORE _html.escape re-escapes it downstream,
+    # otherwise titles/crumbs render as "&amp;amp;" (double-escape bug found live 11 Dec 2026).
+    h1_text = _html.unescape(_strip_tags(re.search(r"<h1[^>]*>(.*?)</h1>", article, flags=re.S).group(1)))
     page_title = h1_text or meta.get("title", title)
 
     # TOC from h2/h3.
     toc_items = []
     for hm in re.finditer(r'<h([23]) id="([^"]+)">(.*?)</h[23]>', article, flags=re.S):
-        lvl, hid, inner = hm.group(1), hm.group(2), _strip_tags(hm.group(3))
+        lvl, hid, inner = hm.group(1), hm.group(2), _html.unescape(_strip_tags(hm.group(3)))
         toc_items.append(
             f'<li class="lvl{lvl}"><a href="#{hid}">{_html.escape(inner)}</a></li>'
         )
@@ -392,12 +395,7 @@ def render_page(slug, num, title, group, cfg, search_json):
     <span>Search guidelines…</span><kbd>CTRL K</kbd>
   </button>
   <div id="socials" style="display:flex;gap:2px">{soc_html}</div>
-</header>
-
-<div class="shell">
-  <aside class="sidebar" id="sidebar" aria-label="Guidelines navigation">
-    <div id="navlist">{nav_html}</div>
-    <div class="sys">
+      <div class="sys">
       <span class="syslabel">
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.4v2.6M12 19v2.6M2.4 12H5M19 12h2.6M5.2 5.2l1.9 1.9M16.9 16.9l1.9 1.9M18.8 5.2l-1.9 1.9M7.1 16.9l-1.9 1.9"/></svg>
         System
@@ -407,19 +405,28 @@ def render_page(slug, num, title, group, cfg, search_json):
         <button data-set-theme="dark" aria-label="Dark volume" aria-pressed="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><path d="M20.5 14.6A8.6 8.6 0 1 1 9.4 3.5a7 7 0 0 0 11.1 11.1z"/></svg></button>
       </span>
     </div>
-  </aside>
+</header>
+<div class="windlines" aria-hidden="true"><i></i><i></i><i></i></div>
 
+<aside class="sidebar" id="sidebar" aria-label="Guidelines navigation">
+  <div id="navlist">{nav_html}</div>
+      <div class="sys">
+      <span class="syslabel">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.4v2.6M12 19v2.6M2.4 12H5M19 12h2.6M5.2 5.2l1.9 1.9M16.9 16.9l1.9 1.9M18.8 5.2l-1.9 1.9M7.1 16.9l-1.9 1.9"/></svg>
+        System
+      </span>
+      <span class="seg" role="group" aria-label="Theme">
+        <button data-set-theme="light" aria-label="Light volume" aria-pressed="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.4v2.6M12 19v2.6M2.4 12H5M19 12h2.6M5.2 5.2l1.9 1.9M16.9 16.9l1.9 1.9M18.8 5.2l-1.9 1.9M7.1 16.9l-1.9 1.9"/></svg></button>
+        <button data-set-theme="dark" aria-label="Dark volume" aria-pressed="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><path d="M20.5 14.6A8.6 8.6 0 1 1 9.4 3.5a7 7 0 0 0 11.1 11.1z"/></svg></button>
+      </span>
+    </div>
+</aside>
+
+<div class="flow">
   <main class="main">
     <div class="col">
       <div class="crumbs" id="crumbs">{crumbs}</div>
-      <article class="article" id="article">
-{article}
-      </article>
-      <div class="pager" id="pager">{pager}</div>
-      <div class="pagefoot" id="pagefoot">{foot}</div>
-    </div>
-
-    <nav class="toc" id="toc" aria-label="On this page">
+      <nav class="toc" id="toc" aria-label="On this page">
       <div class="toclabel">On this page</div>
       <ol id="toclist">{toc_html}</ol>
       <div class="tocfoot" id="tocfoot">
@@ -428,6 +435,12 @@ def render_page(slug, num, title, group, cfg, search_json):
         <a href="https://github.com/logansolamanhermes/vindur" target="_blank" rel="noopener">Repository ↗</a>
       </div>
     </nav>
+      <article class="article" id="article">
+{article}
+      </article>
+      <div class="pager" id="pager">{pager}</div>
+      <div class="pagefoot" id="pagefoot">{foot}</div>
+    </div>
   </main>
 </div>
 
