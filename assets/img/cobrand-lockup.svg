@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="700" viewBox="0 0 1600 700" role="img">
+<rect width="1600" height="700" fill="#F3F4F6"/>
+<text x="64" y="52" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="15" letter-spacing="2.5" fill="#06B6D4">FIG 09.1 — CO-BRAND LOCKUP</text>
+<text x="64" y="120" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="14" letter-spacing="1.5" fill="#4B5563" text-anchor="start" font-weight="400">CORRECT — HORIZONTAL</text>
+<line x1="80" y1="173" x2="150" y2="167" stroke="#4B5563" stroke-width="4"/><line x1="80" y1="193" x2="150" y2="187" stroke="#06B6D4" stroke-width="6"/><line x1="80" y1="213" x2="150" y2="207" stroke="#4B5563" stroke-width="4"/>
+<text textLength="300" lengthAdjust="spacingAndGlyphs" x="200" y="222" font-family="Archivo, 'Helvetica Neue', Arial, sans-serif" font-size="96" letter-spacing="-3" fill="#4B5563" text-anchor="start" font-weight="700">VINDUR</text>
+<text x="512" y="180" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="28" fill="#4B5563">®</text>
+<rect x="560" y="145" width="2" height="90" fill="#4B5563"/>
+<text x="561" y="270" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" letter-spacing="1.5" fill="#5A6B7A" text-anchor="middle" font-weight="400">1 PT · 1 PORTAL-HEIGHT</text>
+<rect x="610" y="160" width="70" height="70" fill="none" stroke="#4B5563" stroke-width="2"/>
+<text x="700" y="215" font-family="Archivo, 'Helvetica Neue', Arial, sans-serif" font-size="64" letter-spacing="-3" fill="#4B5563" text-anchor="start" font-weight="700">PARTNER</text>
+<text x="64" y="320" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" letter-spacing="1.5" fill="#5A6B7A" text-anchor="start" font-weight="400">VINDUR AT 1.2X · PARTNER AT 1.0X · VINDUR FIRST, ALWAYS</text>
+<text x="64" y="380" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="14" letter-spacing="1.5" fill="#4B5563" text-anchor="start" font-weight="400">STACKED VARIANT — VINDUR TOP</text>
+<line x1="65" y1="418" x2="111" y2="415" stroke="#4B5563" stroke-width="3"/><line x1="65" y1="432" x2="111" y2="428" stroke="#06B6D4" stroke-width="4"/><line x1="65" y1="445" x2="111" y2="442" stroke="#4B5563" stroke-width="3"/>
+<text x="150" y="446" font-family="Archivo, 'Helvetica Neue', Arial, sans-serif" font-size="64" letter-spacing="-3" fill="#4B5563" text-anchor="start" font-weight="700">VINDUR</text>
+<line x1="64" y1="480" x2="500" y2="480" stroke="#4B5563" stroke-width="1"/>
+<rect x="64" y="510" width="48" height="48" fill="none" stroke="#4B5563" stroke-width="2"/>
+<text x="130" y="544" font-family="Archivo, 'Helvetica Neue', Arial, sans-serif" font-size="48" letter-spacing="-3" fill="#4B5563" text-anchor="start" font-weight="700">PARTNER</text>
+<text x="900" y="380" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="14" letter-spacing="1.5" fill="#06B6D4" text-anchor="start" font-weight="400">EQUAL SIZING — PROHIBITED</text>
+<line x1="901" y1="418" x2="947" y2="415" stroke="#4B5563" stroke-width="3"/><line x1="901" y1="432" x2="947" y2="428" stroke="#06B6D4" stroke-width="4"/><line x1="901" y1="445" x2="947" y2="442" stroke="#4B5563" stroke-width="3"/>
+<text x="980" y="446" font-family="Archivo, 'Helvetica Neue', Arial, sans-serif" font-size="48" letter-spacing="-3" fill="#4B5563" text-anchor="start" font-weight="700">VINDUR</text>
+<rect x="1300" y="410" width="40" height="40" fill="none" stroke="#4B5563" stroke-width="2"/>
+<text x="1350" y="444" font-family="Archivo, 'Helvetica Neue', Arial, sans-serif" font-size="48" letter-spacing="-3" fill="#4B5563" text-anchor="start" font-weight="700">PARTNER</text>
+<line x1="880" y1="400" x2="1536" y2="580" stroke="#06B6D4" stroke-width="4"/>
+<text x="900" y="620" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="14" letter-spacing="1.5" fill="#06B6D4" text-anchor="start" font-weight="400">PROHIBITED — EQUAL SIZING</text>
+<text x="64" y="680" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" letter-spacing="1.5" fill="#5A6B7A" text-anchor="start" font-weight="400">MIN. WIDTH 120 PX DIGITAL / 40 MM PRINT · CLEAR SPACE 1 PORTAL-HEIGHT AROUND COMPOSITE</text>
+</svg>
